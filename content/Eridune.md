@@ -3,7 +3,7 @@ tags: [eridune, uebersicht]
 typ: uebersicht
 gewicht: 100
 kurz: Ein Kontinent am Rande des Ozeans — Thron, Flux und die Ordnung der Götter.
-aktualisiert: 2026-11-10
+aktualisiert: 2026-11-27
 ---
 # Eridune
 
@@ -19,7 +19,7 @@ Eridune ist der Kontinent, auf dem alles spielt: die Hauptstadt [[Calveris]], di
 - **Konzepte**: [[Eidenflux]] · [[Magokratie]] · [[Flux und Magie]]
 - **Kosmologie**: [[Cosmologie triplanaire]] · [[Log]] · [[Mna]] · [[Nyr]] · [[Hallows und Thron]]
 - **Mythen und Geschichte**: [[Schöpfung]] · [[Tod des Kaiserpaars]] · [[Zeitleiste]]
-- **Verkehr**: [[Eridune-1]]
+- **Verkehr**: [[Eridune-1]] · [[Zahnradbahn]]
 
 ## Kosmologie
 Drei Götter kennt Eridune: [[Mna]], die Mutter von Chaos, Wandel und Schöpfung; ihre Tochter [[Nyr]], Göttin von Zeit und Kontrolle; und [[Log]], den Gott des Stillstands und des Todes, dessen Leib der Kontinent sein soll. In der Vorzeit stahl Nyr ihrem Onkel Log ein wenig Ordnung → [[Nyrs Raub]]. Die Götter wohnen in den Hallows Above → [[Ebenen]]. Die Cosmographen haben daraus ein eigenes Modell gebaut, das in manchem von der Überlieferung abweicht → [[Cosmologie triplanaire]].

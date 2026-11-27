@@ -1,5 +1,5 @@
 {
-  "coverage": "64 Einträge",
+  "coverage": "65 Einträge",
   "pages": [
     {
       "path": "index",
@@ -296,6 +296,15 @@
       "title": "Nyrs Raub",
       "type": "mythos",
       "w": 55
+    },
+    {
+      "path": "Zahnradbahn",
+      "title": "Zahnradbahn",
+      "type": "verkehr",
+      "w": 55,
+      "aliases": [
+        "Zahnradbahn von Calveris"
+      ]
     },
     {
       "path": "Akzeptanz von Flux-Technik",
