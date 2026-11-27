@@ -1,5 +1,5 @@
 {
-  "coverage": "65 Einträge",
+  "coverage": "67 Einträge",
   "pages": [
     {
       "path": "index",
@@ -319,38 +319,29 @@
       "w": 50
     },
     {
-      "path": "Faune",
-      "title": "Faune",
-      "type": "volk",
-      "w": 45
-    },
-    {
-      "path": "Feen",
-      "title": "Feen",
-      "type": "volk",
-      "w": 45
-    },
-    {
-      "path": "Nachtwache",
-      "title": "Nachtwache",
-      "type": "fraktion",
-      "w": 45,
-      "aliases": [
-        "Nachtwächter",
-        "Nightwatcher"
-      ]
-    },
-    {
-      "path": "Wurzelzorn",
-      "title": "Wurzelzorn",
-      "type": "fraktion",
-      "w": 45
-    },
-    {
       "path": "Ahnengeister",
       "title": "Ahnengeister",
       "type": "konzept",
       "w": 40
+    },
+    {
+      "path": "Akademie de Clairlune",
+      "title": "Akademie de Clairlune",
+      "type": "ort",
+      "w": 40,
+      "aliases": [
+        "Klarmond-Akademie",
+        "Clairlune"
+      ]
+    },
+    {
+      "path": "Institut des Engrenages",
+      "title": "Institut des Engrenages",
+      "type": "ort",
+      "w": 40,
+      "aliases": [
+        "Zahnradschule"
+      ]
     },
     {
       "path": "Bastardnamen",

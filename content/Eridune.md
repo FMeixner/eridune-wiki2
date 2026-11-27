@@ -10,7 +10,7 @@ aktualisiert: 2026-11-27
 Eridune ist der Kontinent, auf dem alles spielt: die Hauptstadt [[Calveris]], die Nordgrenze am [[Illfors]], die Flux-Bahn des [[Eridune-1]] und die Siedlung [[Reisend]]. Jenseits der Küsten liegt nur Ozean — alles Weitere ist Mythos.
 
 ## Themen
-- **Orte**: [[Calveris]] · [[Illfors]] · [[Reisend]] · [[Schlachthausviertel]] · [[Haken und Kerbe]] · [[Die Schatten]]
+- **Orte**: [[Calveris]] · [[Illfors]] · [[Reisend]] · [[Schlachthausviertel]] · [[Haken und Kerbe]] · [[Die Schatten]] · [[Institut des Engrenages]] · [[Akademie de Clairlune]]
 - **Macht am Hof**: [[Kindkaiserin]] · [[Kabinett]] · [[Reichsrat und Unterhaus]] · [[Erstes Dekret]] · [[Idron Delarive]]
 - **Große Häuser**: [[E-Ushanna]] · [[Ey-Minid]]
 - **Fraktionen**: [[Centraleum]] · [[Erbeneid]] · [[Alchemistengilde]] · [[Wurzelzorn]]

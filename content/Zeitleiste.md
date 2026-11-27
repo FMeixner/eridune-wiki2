@@ -15,7 +15,7 @@ aktualisiert: 2026-11-27
 | vor etwa 100 Jahren | Bau der [[Zahnradbahn]] in [[Calveris]], erhöht über den Gassen — noch vor dem Flux |
 | vor etwa 70 Jahren | Der [[Eidenflux]] kommt in die Welt |
 | vor etwa 60 Jahren | Erste [[Infernis]] durch Flux-Experimente |
-| vor etwa 40 Jahren | Die Weinflut: Ein Weinzug der [[Zahnradbahn]] stürzt in eine Gasse; seither gelten die Edikte der Trasse |
+| vor etwa 40 Jahren | Die Weinflut: Ein Zug der [[Zahnradbahn]] stürzt in eine Gasse; die als Wein deklarierte Fracht vergiftet die Brunnen — seither gelten die Edikte der Trasse |
 | vor der Spaltung | [[Ey-Minid]] ist der Kornspeicher Eridunes |
 | vor dem Tod des Kaiserpaars | Der erste Kaiser-Gemahl fällt am [[Illfors]] → [[Erster Kaiser-Gemahl]] |
 | vor etwa 7 Jahren | [[Tod des Kaiserpaars]]: offiziell ein Vasallentod; die [[Kindkaiserin]] übernimmt mit etwa zehn Jahren unter Regentschaft |
