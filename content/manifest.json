@@ -1,5 +1,5 @@
 {
-  "coverage": "76 Einträge",
+  "coverage": "77 Einträge",
   "pages": [
     {
       "path": "index",
@@ -389,6 +389,12 @@
     {
       "path": "Feen",
       "title": "Feen",
+      "type": "volk",
+      "w": 45
+    },
+    {
+      "path": "Firbolg",
+      "title": "Firbolg",
       "type": "volk",
       "w": 45
     },
