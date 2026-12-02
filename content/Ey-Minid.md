@@ -2,15 +2,17 @@
 tags: [eridune, haus]
 typ: haus
 gewicht: 70
-aliases: [Ea-Minid, Minid, Haus der zwei Flüsse]
+aliases: [Ea-Minid, Minid, Haus der zwei Flüsse, Vasall des Korns, Vogelfuttervasall]
 fraktion:
 lehnsherr:
 vasallen:
-aktualisiert: 2026-11-10
+aktualisiert: 2026-12-02
 ---
 # Ey-Minid
 
 Ein altes, sehr mächtiges und einflussreiches Haus im Norden: das **Haus der zwei Flüsse**. Heute heißt es *Ey-Minid*; die Form *Ea-Minid* findet sich nur noch in alten Schriftstücken. Es ist das Stammhaus des [[Erster Kaiser-Gemahl|ersten Kaiser-Gemahls]], seines goldenen Sohnes, des leiblichen Vaters der [[Kindkaiserin]].
+
+Am Kaiserhof führt das Haus traditionell den Titel des **Vasall des Korns**; Spötter nennen es despektierlich den **Vogelfuttervasall**.
 
 Sein Land ist ein kühler, gemäßigter Norden — norddeutsch-dänisch bis skandinavisch —, reich an Holz, Rentieren und Wild; Flüsse, an denen Heilkräuter wachsen; saftige Felder: trotz der Kühle fruchtbar genug für viele für das Land wichtige Pflanzen. Vor der Spaltung des [[Centraleum]]s war es der **Kornspeicher von Eridune**. Traditionell ist es kein kriegerisches, sondern ein wirtschaftsorientiertes Haus; den [[Feen]] steht es traditionell sehr nahe.
 

@@ -2,7 +2,7 @@
 tags: [eridune, fraktion]
 typ: fraktion
 gewicht: 60
-aktualisiert: 2026-11-10
+aktualisiert: 2026-12-02
 ---
 # Alchemistengilde
 
@@ -14,6 +14,8 @@ Eine Heuchelei ist ihr anzumerken: Reiche Alchemisten leben daheim puristisch be
 
 Bei der Frage einer magiebegabten Kaiserin ist die Gilde gespalten: Den Geld- und Machtorientierten ist es völlig egal; die ideologischen Technokraten sehen in einer magischen Kaiserin einen Rückfall in die [[Magokratie]]. Die Ideologen sind in der Minderheit. Würde eine Magiebegabung der [[Kindkaiserin]] als wahr gelten, verlöre sie die Gilde als Wählerschaft. Die Kaiserin will die Gilde reglementieren, um Recht und Ordnung zurückzubringen.
 
+Zuletzt kursieren in Calveris Gerüchte, fluxbetriebene Technik sei instabiler geworden: Heizungen versagen, Arzneien fehlen. Die Gilde schweigt dazu und wirkt nach innen gekehrt; manche munkeln, sie säubere die eigenen Reihen.
+
 ## Ungeklärt
 - Was weiß die Gilde über den angeblichen Rückgang der Magie? → [[Flux und Magie]]
 - Wie reagieren die beiden Flügel auf die Pläne der Kaiserin, die Gilde zu reglementieren?
@@ -22,3 +24,4 @@ Bei der Frage einer magiebegabten Kaiserin ist die Gilde gespalten: Den Geld- un
 - In eingeheirateten Häusern passiert mit dem Spark zunächst nichts. Bleibt das auf Dauer so? → [[Alte Häuser]]
 - Arbeitet die Gilde selbst an Augmentation, und wie weit reicht der Gedanke: bis zum Menschen?
 - Treibt die Gilde Flux-Landwirtschaft voran, obwohl sie hoch umstritten ist? → [[Akzeptanz von Flux-Technik]]
+- Was steckt hinter den Gerüchten über instabile Flux-Technik?

@@ -1,5 +1,5 @@
 {
-  "coverage": "67 Einträge",
+  "coverage": "76 Einträge",
   "pages": [
     {
       "path": "index",
@@ -39,6 +39,16 @@
       ]
     },
     {
+      "path": "Elfenreich im Osten",
+      "title": "Elfenreich im Osten",
+      "type": "ort",
+      "w": 70,
+      "aliases": [
+        "Zeitflut-Stätte",
+        "Der Osten"
+      ]
+    },
+    {
       "path": "Ey-Minid",
       "title": "Ey-Minid",
       "type": "haus",
@@ -46,7 +56,9 @@
       "aliases": [
         "Ea-Minid",
         "Minid",
-        "Haus der zwei Flüsse"
+        "Haus der zwei Flüsse",
+        "Vasall des Korns",
+        "Vogelfuttervasall"
       ]
     },
     {
@@ -166,6 +178,18 @@
       ]
     },
     {
+      "path": "Elfen",
+      "title": "Elfen",
+      "type": "volk",
+      "w": 60,
+      "aliases": [
+        "Ewiges Volk",
+        "Hochelfen",
+        "Elf",
+        "Elfe"
+      ]
+    },
+    {
       "path": "Erbeneid",
       "title": "Erbeneid",
       "type": "fraktion",
@@ -275,6 +299,27 @@
       ]
     },
     {
+      "path": "Flux-Technik",
+      "title": "Flux-Technik",
+      "type": "konzept",
+      "w": 55,
+      "aliases": [
+        "Nullgas",
+        "Imprinting",
+        "Nullglas",
+        "Kapselung"
+      ]
+    },
+    {
+      "path": "Fungril",
+      "title": "Fungril",
+      "type": "volk",
+      "w": 55,
+      "aliases": [
+        "Vasall des Gestern"
+      ]
+    },
+    {
       "path": "Kosmische Schübe",
       "title": "Kosmische Schübe",
       "type": "kosmologie",
@@ -283,6 +328,17 @@
         "Schübe",
         "Astral Realms",
         "elementare Ebene"
+      ]
+    },
+    {
+      "path": "La Brume",
+      "title": "La Brume",
+      "type": "ort",
+      "w": 55,
+      "aliases": [
+        "Süden von Calveris",
+        "Nebelland",
+        "Die Brume"
       ]
     },
     {
@@ -313,10 +369,44 @@
       "w": 50
     },
     {
+      "path": "Clairmarais",
+      "title": "Clairmarais",
+      "type": "ort",
+      "w": 50
+    },
+    {
       "path": "Zeitleiste",
       "title": "Zeitleiste",
       "type": "geschichte",
       "w": 50
+    },
+    {
+      "path": "Faune",
+      "title": "Faune",
+      "type": "volk",
+      "w": 45
+    },
+    {
+      "path": "Feen",
+      "title": "Feen",
+      "type": "volk",
+      "w": 45
+    },
+    {
+      "path": "Nachtwache",
+      "title": "Nachtwache",
+      "type": "fraktion",
+      "w": 45,
+      "aliases": [
+        "Nachtwächter",
+        "Nightwatcher"
+      ]
+    },
+    {
+      "path": "Wurzelzorn",
+      "title": "Wurzelzorn",
+      "type": "fraktion",
+      "w": 45
     },
     {
       "path": "Ahnengeister",
@@ -375,6 +465,14 @@
       "type": "spielercharakter"
     },
     {
+      "path": "Cheffré Lambert",
+      "title": "Cheffré Lambert",
+      "type": "spielercharakter",
+      "aliases": [
+        "Cheffre"
+      ]
+    },
+    {
       "path": "Corentin E-Ushanna",
       "title": "Corentin E-Ushanna",
       "type": "person"
@@ -396,6 +494,14 @@
       "path": "Eliané",
       "title": "Eliané",
       "type": "person"
+    },
+    {
+      "path": "Erko Trampamoss",
+      "title": "Erko Trampamoss",
+      "type": "spielercharakter",
+      "aliases": [
+        "Erko"
+      ]
     },
     {
       "path": "Erster Kaiser-Gemahl",
@@ -451,6 +557,11 @@
       "path": "Reisend",
       "title": "Reisend",
       "type": "ort"
+    },
+    {
+      "path": "Roberta",
+      "title": "Roberta",
+      "type": "person"
     },
     {
       "path": "Schlachthausviertel",
